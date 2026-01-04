@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+build
+coverage
+dist
+public
+.env
+.env.local
+.env.*.local
+.vscode
+.DS_Store
+.idea
+*.log
+*.lock
