@@ -1,0 +1,7 @@
+export * from './email'
+export * from './faq'
+export * from './kpi'
+export * from './privacy-policy'
+export * from './risk-category'
+export * from './soal'
+export * from './spln'

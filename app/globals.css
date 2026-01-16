@@ -1,0 +1,157 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-primary-light: var(--color-primary-light);
+  --color-primary-lighter: var(--color-primary-lighter);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-tertiary: var(--color-text-tertiary);
+  --color-text-white: var(--color-text-white);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-link: var(--color-text-link);
+
+  --color-bg-primary: var(--color-bg-primary);
+  --color-bg-secondary: var(--color-bg-secondary);
+  --color-bg-tertiary: var(--color-bg-tertiary);
+  --color-bg-quaternary: var(--color-bg-quaternary);
+  --color-bg-active-start: var(--color-bg-active-start);
+  --color-bg-active-end: var(--color-bg-active-end);
+
+  --color-border-primary: var(--color-border-primary);
+  --color-border-secondary: var(--color-border-secondary);
+  --color-border-active: var(--color-border-active);
+
+  --color-success: var(--color-success);
+  --color-success-bg: var(--color-success-bg);
+  --color-warning: var(--color-warning);
+  --color-warning-bg: var(--color-warning-bg);
+  --color-error: var(--color-error);
+  --color-error-bg: var(--color-error-bg);
+  --color-info: var(--color-info);
+  --color-info-bg: var(--color-info-bg);
+
+  --color-badge-green: var(--color-badge-green);
+  --color-badge-blue: var(--color-badge-blue);
+  --color-badge-orange: var(--color-badge-orange);
+  --color-badge-red: var(--color-badge-red);
+
+  --color-risk-low-border: var(--color-risk-low-border);
+  --color-risk-low: var(--color-risk-low);
+  --color-risk-low-bg: var(--color-risk-low-bg);
+  --color-risk-moderate-border: var(--color-risk-moderate-border);
+  --color-risk-moderate: var(--color-risk-moderate);
+  --color-risk-moderate-bg: var(--color-risk-moderate-bg);
+  --color-risk-high-border: var(--color-risk-high-border);
+  --color-risk-high: var(--color-risk-high);
+  --color-risk-high-bg: var(--color-risk-high-bg);
+  --color-risk-extreme: var(--color-risk-extreme);
+  --color-risk-extreme-bg: var(--color-risk-extreme-bg);
+
+  --color-risk-very-extreme: var(--color-risk-very-extreme);
+  --color-risk-very-extreme-bg: var(--color-risk-very-extreme-bg);
+
+  --color-status-menunggu: var(--color-status-menunggu);
+  --color-status-dalam-penilaian: var(--color-status-dalam-penilaian);
+  --color-status-proses-swa: var(--color-status-proses-swa);
+  --color-status-proses-swa-bg: var(--color-status-proses-swa-bg);
+  --color-status-finalisasi: var(--color-status-finalisasi);
+  --color-status-selesai: var(--color-status-selesai);
+  --color-status-ditolak: var(--color-status-ditolak);
+
+  --color-action-primary: var(--color-action-primary);
+  --color-action-primary-hover: var(--color-action-primary-hover);
+  --color-action-disabled: var(--color-action-disabled);
+  --color-action-disabled-bg: var(--color-action-disabled-bg);
+  --color-action-completed: var(--color-action-completed);
+  --color-action-warning: var(--color-action-warning);
+  --color-action-info: var(--color-action-info);
+}
+
+:root {
+  /* --- Primary Brand Colors --- */
+  --color-primary: #1967d2;
+  --color-primary-dark: #1557b0;
+  --color-primary-light: #e8f0fe;
+  --color-primary-lighter: #f1f7ff;
+
+  /* --- Background Colors --- */
+  --color-bg-primary: #fff;
+  --color-bg-secondary: #fafbfc;
+  --color-bg-tertiary: #f8f9fa;
+  --color-bg-quaternary: #f5f7f9;
+  --color-bg-active-start: #e8f0fe;
+  --color-bg-active-end: #f1f7ff;
+
+  /* --- Text Colors --- */
+  --color-text-primary: #202124;
+  --color-text-secondary: #5f6368;
+  --color-text-tertiary: #9aa0a6;
+  --color-text-white: var(--color-bg-primary);
+  --color-text-muted: #64748b;
+  --color-text-link: #1967d2;
+
+  /* --- Border Colors --- */
+  --color-border-primary: #e8eaed;
+  --color-border-secondary: #dadce0;
+  --color-border-active: #1967d2;
+
+  /* --- Status Colors --- */
+  --color-success: #188038;
+  --color-success-bg: #e6f4ea;
+  --color-warning: #f9ab00;
+  --color-warning-bg: #fef7e0;
+  --color-error: #ea4335;
+  --color-error-bg: #fce8e6;
+  --color-info: #1967d2;
+  --color-info-bg: #e8f0fe;
+
+  /* --- Feature Badge Colors --- */
+  --color-badge-green: #4caf50;
+  --color-badge-blue: #2196f3;
+  --color-badge-orange: #ff9800;
+  --color-badge-red: #f44336;
+
+  /* --- Risk Assessment Colors --- */
+  --color-risk-low-border: #6ee7b7;
+  --color-risk-low: #047857;
+  --color-risk-low-bg: #d1fae5;
+  --color-risk-moderate-border: #fcd34d;
+  --color-risk-moderate: #d97706;
+  --color-risk-moderate-bg: #fef3c7;
+  --color-risk-high-border: #fca5a5;
+  --color-risk-high: #dc2626;
+  --color-risk-high-bg: #fee2e2;
+  --color-risk-extreme: #991b1b;
+  --color-risk-extreme-bg: #fee2e2;
+
+  --color-risk-very-extreme: #450a0a;
+  --color-risk-very-extreme-bg: #7f1d1d;
+
+  /* --- Workflow Status Colors --- */
+  --color-status-menunggu: #6b7280;
+  --color-status-dalam-penilaian: #1e40af;
+  --color-status-proses-swa: #ea580c;
+  --color-status-proses-swa-bg: #fed7aa;
+  --color-status-finalisasi: #7c3aed;
+  --color-status-selesai: #047857;
+  --color-status-ditolak: #dc2626;
+
+  /* --- Action & Button Colors --- */
+  --color-action-primary: #2f6fed;
+  --color-action-primary-hover: #2563eb;
+  --color-action-disabled: #9ca3af;
+  --color-action-disabled-bg: #f9fafb;
+  --color-action-completed: #10b981;
+  --color-action-warning: #f9ab00;
+  --color-action-info: #2196f3;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-secondary text-text-primary;
+  }
+}
